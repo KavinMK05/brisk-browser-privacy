@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brisk Browser — Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for Brisk Browser and Brisk Browser Lite for Android." />
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --ink: #14232d;
+      --muted: #5d6c77;
+      --hairline: #e2ded5;
+      --accent: #0b8ca6;
+      --accent-dark: #07677d;
+      --accent-soft: #e1f3f7;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .top {
+      background: linear-gradient(135deg, #0a2632 0%, #0b4a5b 55%, #0c7c93 100%);
+      color: #fff;
+      padding: 42px 22px 38px;
+    }
+    .top-inner, main, footer { max-width: 780px; margin: 0 auto; }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .mark {
+      width: 48px; height: 48px; flex: 0 0 48px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, #12a7c4, #07809b);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22);
+    }
+    .mark svg { width: 30px; height: 30px; display: block; }
+    .brand-name { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
+    .brand-sub { font-size: 12.5px; color: #b7e5ef; margin-top: 1px; }
+    h1 { margin: 28px 0 8px; font-size: clamp(30px, 6vw, 42px); line-height: 1.12; letter-spacing: -0.025em; }
+    .meta { color: #c9eef5; font-size: 13.5px; margin: 0; }
+    main { padding: 28px 20px 10px; }
+    .summary {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-left: 4px solid var(--accent);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 0 0 24px;
+      font-size: 15px;
+    }
+    .summary strong { color: var(--accent-dark); }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin: 0 0 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+    }
+    h3 { margin: 17px 0 5px; font-size: 14.5px; }
+    p { margin: 0 0 11px; font-size: 15px; color: #2a3a44; }
+    ul { margin: 6px 0 12px; padding-left: 22px; }
+    li { margin: 5px 0; font-size: 15px; color: #2a3a44; }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+    a { color: var(--accent-dark); text-underline-offset: 2px; }
+    a:hover { color: var(--accent); }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0 4px; }
+    th, td { text-align: left; vertical-align: top; padding: 10px 12px; border: 1px solid var(--hairline); }
+    th { background: #fbfaf7; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    td { color: #2a3a44; }
+    .note { font-size: 13px; color: var(--muted); }
+    footer { padding: 12px 20px 44px; color: var(--muted); font-size: 13px; }
+    footer p { color: var(--muted); font-size: 13px; }
+    @media (max-width: 520px) {
+      section { padding: 18px 17px; border-radius: 14px; }
+      .top { padding: 30px 18px 28px; }
+      table, th, td { font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <div class="brand">
+        <div class="mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 12 L18 52" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+            <path d="M33 22 a15 15 0 1 0 0.05 0" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">Brisk Browser</div>
+          <div class="brand-sub">Fast, lightweight Android browser</div>
+        </div>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: December 20, 2026 &nbsp;•&nbsp; Applies to Brisk Browser and Brisk Browser Lite</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="summary">
+      <strong>The short version:</strong> Brisk Browser does not require an account and does not operate servers that collect your browsing history or VPN traffic. Your browsing history, preferences, and WireGuard profiles stay on your device. The free version shows ads through Google AdMob, and purchases are processed by Google Play. This policy explains those third-party data practices in detail.
+    </div>
+
+    <section id="scope">
+      <h2>1. Scope and developer</h2>
+      <p>This Privacy Policy describes how the Brisk Browser Android application (package <code>com.brisk.browser</code>) and Brisk Browser Lite (package <code>com.brisk.browser.lite</code>) — together, “Brisk,” “the app,” or “we” — handle information. It applies to the app and to the Google Play store listing for the app.</p>
+      <p>Brisk is a general-purpose web browser built on Android System WebView. It does not provide user accounts, cloud sync, or developer-operated proxy servers.</p>
+    </section>
+
+    <section id="on-device">
+      <h2>2. Information stored on your device</h2>
+      <p>Brisk stores the following information locally on your device. This information is not transmitted to or collected by the developer:</p>
+      <ul>
+        <li><strong>App preferences</strong> — settings such as keep screen on, ad blocking, dark mode, full screen, search engine, desktop site, and the total blocked-request counter.</li>
+        <li><strong>Browsing history</strong> — pages you visit in standard (non-incognito) tabs. You can delete individual history entries or clear all history at any time.</li>
+        <li><strong>Website data</strong> — standard WebView cookies, cache, local storage, and site data needed by websites you visit.</li>
+        <li><strong>WireGuard VPN profiles</strong> — configuration text you paste or import is stored in the app's private storage. It is not sent to the developer.</li>
+        <li><strong>Pro entitlement status</strong> — a local flag recording whether Remove ads (Pro) has been unlocked on the device, kept in sync with Google Play.</li>
+        <li><strong>Downloaded files</strong> — files you download are saved to your device through Android's DownloadManager.</li>
+      </ul>
+    </section>
+
+    <section id="incognito">
+      <h2>3. Incognito mode</h2>
+      <p>Incognito tabs use a separate private browsing session. Pages opened in Incognito are not added to browsing history. When your Incognito session ends, Brisk clears the private session's cookies, cache, and site data. Incognito does not change how websites, your network operator, or the sites you visit may collect information, and it does not hide your IP address from websites you visit. For IP-address privacy, you can configure a VPN using your own WireGuard profile.</p>
+    </section>
+
+    <section id="network">
+      <h2>4. Network connections and browsing</h2>
+      <ul>
+        <li><strong>Websites you visit:</strong> When you enter an address or search, the request goes from your device directly to the website or the search engine you selected. Those providers handle data under their own privacy policies.</li>
+        <li><strong>Ad blocking:</strong> Brisk compares requests against a blocklist built into the app on your device. Blocklist checks happen locally; Brisk does not send the addresses you visit to the developer.</li>
+        <li><strong>WireGuard VPN:</strong> If you import a WireGuard profile, Android's <code>VpnService</code> routes traffic covered by the profile's <code>AllowedIPs</code> directly between your device and the WireGuard peer you configured. Brisk does not operate VPN servers and does not receive, log, or sell your VPN traffic. A provider you choose for a profile may have its own privacy policy.</li>
+      </ul>
+    </section>
+
+    <section id="third-parties">
+      <h2>5. Third-party services and SDKs</h2>
+      <p>Brisk uses the following Google services. They may process information as described in their own policies.</p>
+
+      <h3>Google AdMob (free version)</h3>
+      <p>Brisk displays ads through the Google Mobile Ads SDK unless Remove ads (Pro) is unlocked. According to Google's disclosures, the Google Mobile Ads SDK may collect and share:</p>
+      <ul>
+        <li>IP address, which may be used to estimate general (approximate) location;</li>
+        <li>App and device identifiers, including the Android advertising ID and App Set ID;</li>
+        <li>User product interactions, such as app launches, taps, and ad views;</li>
+        <li>Diagnostic and performance information, such as crash logs and app performance data.</li>
+      </ul>
+      <p>Google uses this information for advertising, analytics, measurement, and fraud prevention. Data is transmitted using encryption in transit. Brisk's developer does not receive or use this data for any separate purpose. You can learn more at <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a>.</p>
+      <p>Where required by law, the app requests consent for personalized ads through Google's User Messaging Platform. If consent is required, you can review or change your choice from <strong>Menu → Privacy options</strong> inside the app. You can also reset or delete your advertising ID in your Android device settings.</p>
+
+      <h3>Google Play Billing</h3>
+      <p>The optional one-time Remove ads (Pro) purchase is processed by Google Play. Brisk receives confirmation of purchase status from Google Play to unlock the feature and does not receive your full payment card details. Google processes payment information under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/terms" rel="noopener">Google Play Terms of Service</a>.</p>
+
+      <h3>Google Play In-App Updates</h3>
+      <p>Brisk checks Google Play for app updates and may offer to update the app through Google Play's in-app updates service. This is handled by Google Play and is subject to Google's privacy policy.</p>
+    </section>
+
+    <section id="permissions">
+      <h2>6. Permissions</h2>
+      <ul>
+        <li><strong>Internet and network state</strong> — to load websites and check connectivity.</li>
+        <li><strong>Billing</strong> — to enable the optional Remove ads (Pro) purchase through Google Play.</li>
+        <li><strong>Wake lock and foreground service</strong> — used to keep an active WireGuard VPN connection running reliably.</li>
+        <li><strong>Advertising ID and ad-services permissions</strong> — declared by the Google Mobile Ads SDK to serve and measure ads in the free version.</li>
+      </ul>
+      <p>Brisk does not request access to your contacts, camera, microphone, precise location, SMS messages, call logs, or general file storage. You choose files explicitly when importing a WireGuard profile or uploading a file to a website through Android's system picker.</p>
+    </section>
+
+    <section id="retention">
+      <h2>7. Retention and deletion</h2>
+      <p>Local data remains on your device until you delete it. You can:</p>
+      <ul>
+        <li>Clear browsing history from <strong>Menu → History</strong>.</li>
+        <li>Clear cache, cookies, site storage, and history from <strong>Menu → Clear browsing data</strong>.</li>
+        <li>Remove saved VPN profiles from the VPN sheet.</li>
+        <li>Uninstall the app to remove its local app data from your device (subject to Android backup settings you control).</li>
+      </ul>
+      <p>If you enable Android's system backup, Android may back up some app data under your own Google account settings. Brisk does not operate a server from which we could delete your local data because we do not collect it.</p>
+    </section>
+
+    <section id="children">
+      <h2>8. Children's privacy</h2>
+      <p>Brisk is a general-purpose web browser intended for a general audience and is not directed to children under 13. Because Brisk can display the open web, parents and guardians should supervise children's browsing. We do not knowingly collect personal information from children. If you believe a child has provided personal information to us, contact the developer using the details on the Google Play listing so we can address it.</p>
+    </section>
+
+    <section id="security">
+      <h2>9. Security</h2>
+      <p>Brisk reduces its data footprint by keeping browsing history, settings, and VPN profiles on your device and not operating a collection server. No method of transmission or storage is completely secure; please protect your device with a screen lock and keep your WireGuard private keys confidential.</p>
+    </section>
+
+    <section id="changes">
+      <h2>10. Changes to this policy</h2>
+      <p>We may update this policy when Brisk's features or legal requirements change. When we do, we will update the effective date at the top of this page. Significant changes will be reflected on this page and, where appropriate, in the app's Google Play release notes.</p>
+    </section>
+
+    <section id="contact">
+      <h2>11. Contact</h2>
+      <p>For privacy questions or requests about Brisk Browser, please use the developer contact email published on the <strong>Brisk Browser: Fast &amp; Light</strong> Google Play listing. We will respond as soon as reasonably possible.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Brisk Browser Privacy Policy &nbsp;•&nbsp; Effective December 20, 2026</p>
+  </footer>
+</body>
+</html>
